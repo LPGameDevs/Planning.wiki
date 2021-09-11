@@ -1,0 +1,4 @@
+ - Planning
+   - Google Play
+   - Release Artifacts
+   - Itch.io
