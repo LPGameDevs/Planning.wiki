@@ -1,4 +1,4 @@
- - Planning
+ - [Planning]()
    - [Google Play](Google-Play-Store)
    - Release Artifacts
    - Itch.io
