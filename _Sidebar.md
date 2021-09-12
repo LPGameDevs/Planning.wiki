@@ -1,4 +1,4 @@
  - [Planning](Videos)
    - [Google Play](Google-Play-Store)
-   - Release Artifacts
+   - [Release Artifacts](Github-Releases)
    - Itch.io
