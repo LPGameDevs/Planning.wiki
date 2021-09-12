@@ -1,4 +1,4 @@
  - [Planning](Videos)
    - [Google Play](Google-Play-Store)
-   - [Release Artifacts](Github-Releases)
+   - [Release Artifacts](How-to-create-Releases-from-deployment-Artifacts)
    - Itch.io
